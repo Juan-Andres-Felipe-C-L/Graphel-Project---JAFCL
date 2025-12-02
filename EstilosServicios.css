@@ -1,0 +1,212 @@
+:root{
+    --ColorPrincipal: #14213D;
+    --Color1: #0096C7;
+    --Color2: #ffffff;
+    --Color3: #FB5607;
+    --Color4: #D6D5C9; 
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    height: 100vh;
+}
+
+.Encabezado{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--ColorPrincipal);
+    height: 10vh;
+    width: 100vw;
+}
+
+.ContenedorTitulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 50vw; 
+}
+
+.parte1{
+    color: var(--Color2);
+}
+
+.parte2{
+    color: var(--Color1);
+    margin: 5px;
+}
+
+.ContenedorMenu{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    width: 50vw;
+    padding: 100px;
+}
+
+a{
+    font-weight: bold;
+    text-decoration: none;    
+    color: var(--Color2);
+}
+
+.Activo{
+    color: var(--Color1);
+}
+
+hr{
+    height: 5px;
+    width: 100vw;
+    border-color: var(--Color1);
+    background-color: var(--Color1);
+}
+
+.Segundo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--ColorPrincipal);
+    height: 10vh;
+    width: 100vw;
+}
+
+.Contenedor1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 50vw;    
+}
+
+h3{
+    color: var(--Color2);
+}
+
+.Contenedor2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 50vw;
+}
+
+input{
+    padding: 5px;
+}
+
+button{
+    background-color: var(--Color3);
+    border-color: var(--Color3);
+    margin: 2px;
+    padding: 5px;
+}
+
+.Tercero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--Color2);
+    height: 70vh;
+    width: 100vw;
+    text-align: left;
+}
+
+.ContenedorSub{
+    width: 80vw;
+}
+
+.Subtitulo{
+    color: black;
+    margin-top: 10px;
+}
+.Contenedor-tercero{
+    display: grid;
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    height: 70vh;
+    width: 80vw;
+}
+
+
+
+.Contenedor1-1{
+    grid-column: span 2;
+    grid-row: span 2;
+    margin-top: 10px;
+    background-color: var(--Color4);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.Contenedor1-2{
+    background-color: var(--ColorPrincipal);
+    grid-row: span 3;
+    margin-top: 10px;
+    margin-left: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+p{
+    color: var(--Color2);
+}
+
+.Contenedor1-3{
+    grid-column: span 2;
+    grid-row: span 2;
+    padding: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: var(--Color4);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.Contenedor1-4{
+    grid-column: span 2;
+    grid-row: span 2; 
+    margin-bottom: 10px;
+    background-color: var(--Color4);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.Titulo-opciones{
+    color: black;
+}
+
+.Texto-opciones{
+    color: black;
+}
+
+.PiePagina{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Color1);
+    height: 10vh;
+    width: 100vw;
+}
+
+.TextPie{
+    color: var(--Color2);
+}
